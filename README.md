@@ -141,6 +141,10 @@ A thin laptop has to draw a very sharp screen, so start at the top:
 4. If the computer has 16 GB or less, close Ollama and see whether that helps. The people then use written lines until it runs again.
 5. Plug the laptop in; on battery it slows itself down.
 
+The mod's own looks get lighter by themselves when the game runs slowly (Config: **Lighter when slow**).
+
+To have it looked into: go where it is slow, type `/ftreport` in the chat, and play on for half a minute. The numbers are then on the clipboard, and in `fracturedtime-report.txt` in the game's folder. Talk to a villager first, and it says how long the answers took, too. Nothing is sent anywhere by itself.
+
 ## If something goes wrong
 
 | What you see | What to do |
