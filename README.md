@@ -88,10 +88,12 @@ Updating later: put the new file in and take the old one out. Two copies in the 
 
 ## 6. Give the game enough memory
 
-In the launcher: **Installations** > the NeoForge one > **Edit** > **More Options** > **JVM Arguments**. Change `-Xmx2G` to:
+In the launcher: **Installations** > the NeoForge one > **Edit** > **More Options** > **JVM Arguments**. The launcher gives the game 4 GB
+(`-Xmx4G` in that line). Leave everything else in the line as it is, and:
 
-- `-Xmx4G` if the computer has 8 GB
-- `-Xmx6G` if it has 16 GB or more (`-Xmx5G` if it has 16 GB and you also do step 8)
+- leave `-Xmx4G` if the computer has 8 GB, or if it is a Mac with 16 GB and you also do step 8 (the game and the model share its memory)
+- otherwise change it to `-Xmx6G` if it has 16 GB or more
+- if it says `-Xmx2G`, make it `-Xmx4G` at the least
 
 ## 7. Play
 
@@ -122,7 +124,7 @@ Without this step the game still runs and the people still live their lives, but
 |---|---|---|
 | 16 GB | `ollama pull qwen3:4b` | 2.5 GB |
 | A Mac with 24 GB or more, or a PC whose graphics card has 8 GB or more | `ollama pull gemma4:e4b` | 9.6 GB |
-| 8 GB | not advised: the model takes about 4 GB while you play, and the game needs that | |
+| 8 GB | not advised: the model takes about 5 GB while you play, and the game needs that | |
 
 3. See that it answers, in the same terminal: `ollama run qwen3:4b "Say hello"` (or with the other model's name). Words should come back.
 4. Start the game and open your world. The mod finds the model by itself; there is nothing to set.
@@ -140,6 +142,9 @@ A thin laptop has to draw a very sharp screen, so start at the top:
 3. Mods > Fractured Time > Config: **Physics** to Minimal, **Waves** to 1, **Particle Density** to 0.5, **Real rain** off.
 4. If the computer has 16 GB or less, close Ollama and see whether that helps. The people then use written lines until it runs again.
 5. Plug the laptop in; on battery it slows itself down.
+6. On a Mac, try the game's other way of drawing: Video Settings > **Graphics API** > *Prefer Vulkan (Experimental)*, then start the game again.
+   Minecraft calls it experimental. The mod looks the same with it (seen on a PC, not yet on a Mac). If it is no better, or something looks
+   wrong, set it back to *Default*.
 
 The mod's own looks get lighter by themselves when the game runs slowly (Config: **Lighter when slow**).
 
